@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LaunchPad | Complete One-Page Website Package for $99/yr</title>
+    <meta name="description" content="Get your business online today. One-page website, domain, hosting, email, and cPanel included for just $99 annually.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="#" class="logo">
+                <i data-lucide="rocket"></i> LaunchPad
+            </a>
+            <nav>
+                <a href="#features">Features</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#contact">Contact</a>
+                <a href="#contact" class="btn btn-primary">Start Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1>Everything you need to go online, <span style="color: var(--primary)">all in one package.</span></h1>
+                <p>Starting at just $99/year. Professional one-page website, custom domain, premium hosting, and business emails included.</p>
+                <div style="display: flex; gap: 1rem; justify-content: center;">
+                    <a href="#pricing" class="btn btn-primary btn-lg">Get Your Website Today</a>
+                    <a href="#features" class="btn btn-lg" style="background: white; border: 1px solid var(--border);">Learn More</a>
+                </div>
+                <div class="hero-badges">
+                    <span class="badge"><i data-lucide="globe" style="width: 14px; vertical-align: middle; margin-right: 4px;"></i> Custom Domain</span>
+                    <span class="badge"><i data-lucide="shield-check" style="width: 14px; vertical-align: middle; margin-right: 4px;"></i> SSL Certificate</span>
+                    <span class="badge"><i data-lucide="mail" style="width: 14px; vertical-align: middle; margin-right: 4px;"></i> 5 Business Emails</span>
+                    <span class="badge"><i data-lucide="layout-template" style="width: 14px; vertical-align: middle; margin-right: 4px;"></i> One-Page Design</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features">
+            <div class="container">
+                <h2>The Business Starter Pack</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i data-lucide="globe"></i></div>
+                        <h3>Custom Domain</h3>
+                        <p>Your own professional .com, .net, or .org domain included in the package. Stand out from the crowd.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i data-lucide="zap"></i></div>
+                        <h3>Premium Hosting</h3>
+                        <p>Lightning-fast cloud hosting with 99.9% uptime. Your site will be ready for visitors at all times.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i data-lucide="settings"></i></div>
+                        <h3>cPanel Access</h3>
+                        <p>Full control over your hosting environment with the industry-standard cPanel control dashboard.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i data-lucide="mail"></i></div>
+                        <h3>Business Email</h3>
+                        <p>Create professional email addresses (you@yourdomain.com) to build trust with your customers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="pricing">
+            <div class="container">
+                <h2>Simple Yearly Pricing</h2>
+                <p style="text-align: center; margin-bottom: 3rem;">No hidden fees. No surprises. Just one simple plan for your business.</p>
+                
+                <div class="pricing-card">
+                    <h3 style="color: var(--primary);">The Launch Plan</h3>
+                    <div class="price">$99 <span>/year</span></div>
+                    <ul class="pricing-features">
+                        <li><i data-lucide="check-circle-2" style="color: #4ade80;"></i> Professional One-Page Website</li>
+                        <li><i data-lucide="check-circle-2" style="color: #4ade80;"></i> Custom (.com/.net/.org) Domain</li>
+                        <li><i data-lucide="check-circle-2" style="color: #4ade80;"></i> 1GB High-Speed Cloud Hosting</li>
+                        <li><i data-lucide="check-circle-2" style="color: #4ade80;"></i> cPanel Hosting Dashboard</li>
+                        <li><i data-lucide="check-circle-2" style="color: #4ade80;"></i> 5 Professional Email Accounts</li>
+                        <li><i data-lucide="check-circle-2" style="color: #4ade80;"></i> Free SSL Certificate</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary btn-lg" style="width: 100%; justify-content: center;">Start My Website</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <div class="container">
+                <h2>Ready to Launch?</h2>
+                <div class="contact-form">
+                    <form id="lead-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="business">Business Name</label>
+                            <input type="text" id="business" placeholder="Your Business" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Anything else?</label>
+                            <textarea id="message" rows="4" placeholder="Tell us about your website idea..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg" style="width: 100%; justify-content: center;">Send My Details</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 LaunchPad Solutions. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
